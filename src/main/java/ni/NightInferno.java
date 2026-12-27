@@ -35,9 +35,9 @@ public class NightInferno implements ClientModInitializer {
     private int ticks;
 
     // Works only in your own world (including one you opened to LAN).
-    private static boolean allowed(Minecraft mc) {
-        return mc.player != null && mc.level != null && mc.getSingleplayerServer() != null;
-    }
+  private static boolean allowed(Minecraft mc) {
+    return mc.player != null && mc.level != null;
+}
 
     private static KeyMapping key(String name, int code) {
         return KeyMappingHelper.registerKeyMapping(new KeyMapping("Night Inferno: " + name,
